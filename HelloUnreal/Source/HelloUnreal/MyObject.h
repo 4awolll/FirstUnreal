@@ -8,5 +8,4 @@ UCLASS()
 class HELLOUNREAL_API UMyObject : public UObject
 {
 	GENERATED_BODY()
-	
 };
