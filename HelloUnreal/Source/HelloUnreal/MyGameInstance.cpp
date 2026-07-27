@@ -45,6 +45,5 @@ void UMyGameInstance::Init()
 
 	int32 IntValueFromString = FCString::Atoi(*IntString);
 	float FloatValueFromString = FCString::Atof(*FloatString);
-	FString FloatIntValue = FString::Printf(TEXT("Int:%d Float:%f"), IntValue, FloatValue);
-
+	FString FloatIntValue = FString::Printf(TEXT("Int:%d \nFloat:%f"), IntValue, FloatValue);
 }
