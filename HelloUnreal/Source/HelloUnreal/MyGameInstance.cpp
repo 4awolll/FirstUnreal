@@ -1,9 +1,23 @@
 ﻿#include "MyGameInstance.h"
 
+UMyGameInstance::UMyGameInstance()
+{
+}
+
 void UMyGameInstance::Init()
 {
 	Super::Init();
+	UE_LOG(LogTemp, Log, TEXT("========================"));
 
+	UClass* ClassRuntime = GetClass();
+	UClass* ClassCompile = UMyGameInstance::StaticClass();
+	check(ClassRuntime == ClassCompile);
+
+	UE_LOG(LogTemp, Log, TEXT("학교를 담당하는 클래스 이름 : %s"), *ClassRuntime->GetName());
+
+	UE_LOG(LogTemp, Log, TEXT("========================"));
+#pragma region FString 
+	/*
 	UE_LOG(LogTemp, Log, TEXT("%s"), TEXT("Hello Unreal!"));
 
 	TCHAR LogCharArray[] = TEXT("Hello Unreal");
@@ -46,4 +60,6 @@ void UMyGameInstance::Init()
 	int32 IntValueFromString = FCString::Atoi(*IntString);
 	float FloatValueFromString = FCString::Atof(*FloatString);
 	FString FloatIntValue = FString::Printf(TEXT("Int:%d \nFloat:%f"), IntValue, FloatValue);
+	*/
+#pragma endregion
 }
